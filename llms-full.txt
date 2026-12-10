@@ -1,0 +1,551 @@
+# Olga Ko — full case studies
+
+Full text of the three case studies on Olga Konstantinova's (Olga Ko) portfolio. Summary: llms.txt. Contact: olga.ko.design@gmail.com
+
+
+---
+
+## OrbIT (portfolio link: #case-orbit)
+
+OrbIT:
+
+Simple product management for small teams
+
+OrbIT asks four short questions, prepares a board from a template or AI, and keeps every task, file and priority in one place.
+
+Role
+Product designer
+Year
+2026
+Scope
+Research, prototype
+Platform
+Web
+Type
+Web app
+01
+Overview
+About
+
+OrbIT is my AI project-management app for small teams: one workspace with projects, tasks, Kanban, calendar, list and timeline views, and team analytics. I designed the onboarding and the core task flows, from research to final UI.
+
+Problem
+
+Small teams keep tasks in one tool, talk in Telegram or Slack and store files somewhere else, so work and context get lost. New tools make it worse at the start: people meet a blank board or a long setup and give up before the team ever moves in.
+
+Challenge
+
+Get a new team from sign-up to a board that fits how they already work, with a first task on it, in a few minutes and without building the structure from scratch.
+
+02
+Problem
+
+Teams already use a tracker, but the work around it lives in chats, spreadsheets and email. Managers rebuild the picture by hand for every report, and new tools ask for setup before they show any value.
+
+"Checking every project and preparing reports for clients. I have to gather information from different sources by hand."
+
+— Team lead, manages 8 people and 2–6 client projects
+03
+Research
+
+I ran the research in two stages: first what people say about organizing team work, then how they cope today and what existing tools offer.
+
+Stage 1
+What users say
+
+I interviewed 5 people who work in teams: a freelance designer (22), a team lead with 8 people and 2–6 client projects (34), and three developers (23). I also read Reddit threads in r/managers and r/agency and app reviews of Jira. The same story came up every time: the tracker holds the tasks, but decisions, files and updates are scattered, and keeping it all in sync is manual work.
+
+Work is scattered
+
+"Main tasks are in Pyrus, we talk in Telegram, files are on the corporate Yandex Disk."
+
+— Team lead, interview
+Context gets lost
+
+"In big tasks it's hard to keep track of the context. All important links and decisions should be saved inside the task automatically."
+
+— Developer, interview
+Overload demotivates
+
+"Tasks get lost if nobody is assigned. A large number of tasks and overdue ones demotivates people."
+
+— Team lead, interview
+
+Takeaway: People don't lack a task tracker, they lack one place for the work around tasks. Managers want workload, overdue and unassigned tasks and ready reports; individual contributors want today's priorities, deadlines and comments on their own work. Both value a ready structure over building one from scratch.
+
+Stage 2
+How people cope, and what already exists
+
+People stitch tools together: Trello, Jira, Linear, Pyrus, Redmine or Notion for tasks, Telegram, Slack or Teams for talk, a disk or email for files, and Excel when a client won't learn a new tool. Notifications either flood the inbox or never arrive, so people turn them off or rely on the team lead to ping them.
+
+"Depending on the project: if the client is modern, I organize work in BuildinAI; if the client isn't open to new programs, I keep everything in Excel and talk in Telegram."
+
+— Freelance designer
+Product	What works	What's missing
+
+Trello
+	Simple boards and cards; card and board templates; list automations; checklist progress bars	Boards start empty; subtasks hidden in a context menu; no urgency marker on cards
+
+Jira
+	Picks a template by field of work and asks what data to store at setup; switch between Kanban, table, calendar and timeline; AI can show or sort your tasks	Feature-heavy with a non-intuitive interface; engineering focus that is hard to get used to
+
+Linear
+	AI helps create projects; projects and issues work like Notion pages; fast, keyboard-first	Built for software teams; to-dos sit in a separate tab
+
+Notion
+	Templates you can copy and adapt; flexible pages	AI works poorly; takes time to get used to; "Google docs with more steps"
+
+Asana
+	Simple to get rolling; customizable views; rules speed up assigning	No client-facing portal; pricing jumps by user tiers
+
+Takeaway: Every tool solves one part. Trello is easy but starts blank, Jira and Notion are powerful but slow to set up, Linear is fast but made for engineers. None of them walks a small, mixed team from "we just signed up" to "our process is on the board", which is where OrbIT can win.
+
+Kanban columns
+File Folders
+04
+Three main problems
+01
+
+Setup comes before value. A new workspace starts as a blank board or a long configuration, and people don't know which structure to pick or how to describe their process. Ready structures are valued more than setting things up from scratch.
+
+"Jira is widely used for workload management, though it has a tech / engineering focus and can be hard to get used to."
+
+— r/Managers
+02
+
+Work and context live in different places. Tasks sit in the tracker, decisions in chats and files on a disk, so people lose context and managers gather reports by hand.
+
+"Right now I'm doing so many back and forth emails and WhatsApp messages."
+
+— r/Agency
+03
+
+Too many tasks, too little focus. Long lists and overdue tasks demotivate, notifications are either noise or missing, and nobody sees what matters today.
+
+"In my team, I want people to focus on 1–2 things at a time."
+
+— r/Managers
+05
+Hypotheses
+01
+
+If OrbIT recommends a ready structure (a template or an AI-generated board) based on 3–4 onboarding answers, more new teams will reach a working board instead of leaving at a blank one.
+
+02
+
+If people can review and edit the proposed board before it is created, they will trust the AI result and confirm the structure more often.
+
+03
+
+If a task needs only a name and a deadline, and can be drafted from a short description with AI, new users will create their first task sooner.
+
+04
+
+If each person sees their own tasks grouped by today, tomorrow and later, and team leads see workload and completion in one dashboard, fewer tasks will go overdue and reports will take less manual work.
+
+06
+User scenario
+Step	Registration	Onboarding	Setup method	Structure	Invite team	First tasks	Daily work
+What the user does	Signs up with Google, Microsoft or email	Names the workspace, picks team type, size and role	Picks a template, AI or a blank board	Reviews and edits the proposed columns	Invites people and assigns roles	Adds a task with assignee, deadline and priority	Checks own tasks, updates statuses, tracks deadlines
+Main barrier	Has to invent a password; unclear what comes next	Doesn't know which structure fits; won't fill a long form	Too many similar templates; doesn't know what to tell the AI; a blank board feels intimidating	Statuses don't match the process; AI result looks complex	People don't want to register; unclear permissions	Too many required fields; unclear status	Tasks lost in long lists; overdue tasks demotivate
+Design answer	Google and Microsoft sign-in; email with a 6-digit code	3–4 short questions with ready answers; every step can be skipped	"Prepared for you" from the answers; 4 templates with previews; AI with prompt examples	Editable board preview; everything can change later	Invite by link; ready roles; invite later; guest mode for clients	Only name and deadline required; tasks from a prompt	My tasks by today, tomorrow and later; analytics for leads
+Metric	Registration conversion	Share finishing the first step	Share choosing a template or AI	Share confirming the structure	Invited members per workspace	Time to first task; tasks created	Retention
+07
+Solution
+
+One guided setup that turns a few answers into a ready board, then a workspace where every person sees their own priorities and leads see the whole team.
+
+7.1
+Sign up in one click
+
+The first screen promises the value ("Start managing your projects with AI") and offers Google and Microsoft sign-in above email. Email sign-up only asks for a 6-digit code, with a resend timer, so nobody has to invent a password.
+
+7.2
+Four questions, then a recommendation
+
+Onboarding is 4 steps with a progress bar and a Back link: profile, workspace name and URL, first project, and team type and size. Each question has ready answers (Product team, Agency, Marketing, Development; 1–4 to 25+) and can be skipped. The board in the background fills in as the user answers, so they see what they're building.
+
+7.3
+Template, AI or blank, with a clear best choice
+
+"Choose how to get started" puts the recommended option first: "Prepared for you", a product roadmap workspace for a team of up to 10, built from the answers. Next to it are a short list of templates (Product roadmap, Sprint planning, Feature development, Product discovery), Create with AI with example prompts, and From scratch.
+
+7.4
+Review the board before it exists
+
+Before anything is created, "Preview your structure" shows the proposed columns (To Do, In Progress, Review). People rename, add or remove columns in place, then tap Finish setup. This answers the trust problem with AI: nothing is final until the user says so.
+
+7.5
+First tasks from a prompt
+
+The new board opens with a "Getting started" task and the columns Today, This week and Later. New Task offers three ways in: start with a prompt (up to 500 characters), create from a template or from scratch. The task panel keeps assignees, due date, time estimate, priority, tags, subtasks, files and the activity log in one place, so context stays with the task.
+
+7.6
+One workspace, the view you think in
+
+Every project switches between Kanban, Timeline, Calendar and List, so people who think in spreadsheets or calendars aren't forced into a board. My tasks splits work into Assigned to me, Assigned by me and private tasks, grouped by Today, Tomorrow and Yesterday.
+
+7.7
+Team health at a glance
+
+For leads, Analytics replaces the manual report: average completion time, completion rate, active tasks and projects, productivity over the week, task statuses, tasks by assignee, a contributions map and today's tasks. The project page shows the same at project level, with members, status, target date and recent files.
+
+08
+Results
+Problem	Feature	Metric to track
+Setup comes before value	Recommended setup, templates and Create with AI	Share of new teams choosing a template or AI; share confirming the structure
+AI output isn't trusted	Editable board and task preview before creation	Share finishing setup after the preview
+First task takes too long	Name + deadline only; tasks from a prompt	Time to first task; tasks created in week 1
+Work and context are scattered	Task panel with files, subtasks and activity	Share of tasks with files or comments attached
+Too many tasks, too little focus	My tasks by day; Analytics for leads	Overdue tasks per person; week-4 retention
+
+
+---
+
+## Banco Plata (portfolio link: #case-plata)
+
+Banco Plata:
+
+subscriptions you can see, plan and stop
+
+Plata finds recurring charges on your card, warns you before they hit and lets you stop one merchant without blocking the whole card.
+
+Role
+Product designer
+Year
+2026
+Scope
+Research, prototype
+Platform
+iOS
+Type
+Feature
+01
+Overview
+About
+
+Plata is a mobile bank: a card, credit, cashback and interest-free installments in one app. I designed a feature that finds and tracks subscriptions and other recurring payments on the card.
+
+Problem
+
+Recurring charges were buried in the transaction list, so customers were surprised by renewals and price rises. And when people finally want to stop a charge, they can't find the cancel button, so they block or report the whole card just to stop one merchant.
+
+Challenge
+
+Help people see every recurring charge on their card, know what's coming before it's charged, and stop the one they don't need, without blocking the whole card.
+
+02
+Problem
+
+Customers only notice a subscription when it hits their balance. Trials and yearly renewals arrive unannounced, and when people want to stop a charge, they can't find how to cancel, so they block the whole card.
+
+"Today he got an email saying he owed money… it turned out to be charges from Megacable and Netflix. If he cancels the card, I assume those charges will stop"
+
+— r/MexicoFinanciero
+03
+Research
+
+I split the research into stages: first what people already say about recurring charges, then how they deal with them today and what other products offer.
+
+Stage 1
+What users say
+
+I read 100+ Spanish-language posts from Mexican users on Reddit and in bank-app reviews. The pattern was the same: people don't see a subscription until it costs them money, and when they want out, nobody helps.
+
+Doesn't know how to cancel
+
+"In the cancel section there's no option; it tells me to send an email to cancel, but they don't reply… It's been 4 months and I'm about to pay a fifth time for something I don't even use."
+
+— r/MexicoFinanciero
+Yearly renewals
+
+"I keep a mess of emails, phone photos and loose notes, and I've already missed more than one date just because the document was buried in some chat or folder and I forgot."
+
+— r/Mexico
+User didn't notice transactions
+
+"Today he got an email saying he owed money… it turned out to be charges from Megacable and Netflix."
+
+— r/MexicoFinanciero
+
+Takeaway: Quiet charges leave people lost. They don't know what is charging them or how to stop it, and merchants make cancelling hard on purpose. Frustrated, people close the card or call the bank, so a merchant's problem ends up as the bank's support load.
+
+Stage 2
+How people cope, and what already exists
+
+01 They freeze the card or order a new one instead of cancelling the subscription
+
+"You can't cancel purchases or subscriptions with your bank, they didn't sell you anything… If it's linked to a digital card, block that card and leave it off for at least a month. Obviously it's a pain, because you can't use it for anything else."
+
+— r/MexicoFinanciero
+
+"As a last resort, report your credit card as lost and replace it. Better to pay the 100 or 150 pesos a new card costs."
+
+— r/mexico
+
+There's no single place for recurring payments, so people piece it together. They scroll through statements, emails and App Store subscriptions by hand. When a charge shows a name they don't recognise, they search the web or call the bank. They cancel on the merchant's site, if they can find the button. A charge that already went through needs a separate dispute.
+
+When nothing works, they freeze the card or order a new one. It feels like a fix, but it doesn't reliably stop the charge.
+
+Product	What works	What's missing
+
+Revolut
+	Mark a payment as a subscription; block one merchant	Merchant block and subscription detail live in different places
+
+Copilot Money
+	Recurring dashboard	Only useful for tracking payments, can't block merchants
+
+Monarch Money
+	Calendar of upcoming charges, grouped by day	Mixes subscriptions, bills, transfers and income
+
+Ubank
+	Track a subscription straight from a past transaction	No block or cancel path
+
+Lloyds
+	List, detail, block, cancel and unblock in one place	A short cancel flow can suggest the merchant contract is ended too
+
+Plata today
+	Familiar transaction detail and card controls	Freezing the card is the only control
+
+Takeaway: People treat three different actions as one: cancelling with the merchant, stopping charges at the bank and disputing a past charge. No product helps them tell these apart or covers the whole chain: detect, warn, choose an action, confirm, monitor. Trackers can see subscriptions but can't stop a payment. Banks can block a payment but blur blocking with cancelling. That gap is where Plata can win.
+
+04
+Three main problems
+01
+
+Subscriptions hide among ordinary charges. People see single lines on the statement but not which ones repeat, what they cost together or what comes next. Bank names like "NETFLIX INC." or a payment processor's code don't match the brand, so an unknown charge can look like fraud.
+
+I see individual charges in my statement, but I don't know which ones are subscriptions…
+
+— r/MexicoFinanciero
+02
+
+Trials and yearly renewals surprise people. A free trial turns paid, or a yearly charge lands with no warning; one user paid an unwanted subscription for six months without noticing.
+
+I got charged even if I didn't subscribe.
+
+— r/MexicoFinanciero
+03
+
+Stopping one merchant means blocking the whole card. People can't find the cancel button, so they block or report the card as lost. Freezing or replacing the card doesn't reliably stop the charge either.
+
+"…he estado buscando el botón de cancelar plan un buen rato y no lo veo."
+
+— r/MexicoFinanciero
+05
+Hypotheses
+01
+
+If Plata gathers recurring payments automatically and shows clear merchant names, people will find forgotten subscriptions faster and dispute their own charges less often.
+
+02
+
+If Plata shows the date and amount of the next charge once, with a reminder the user can tune, people will cancel unwanted services before the charge without turning off bank notifications.
+
+03
+
+If cancelling with the merchant, stopping charges at Plata and disputing a past charge are three separate actions with their outcomes explained, there will be fewer wrong expectations and fewer support requests.
+
+04
+
+If people can stop one merchant themselves, fewer will freeze or replace their card.
+
+06
+User scenario
+Step	Signal	Overview	Check	Prepare	Action select	Confirm	Monitor
+What the user does	Gets "New subscription detected" or spots a repeat charge	Opens Subscriptions: monthly and yearly totals, upcoming charges	Opens a subscription: history, frequency, next date and amount	Sets a reminder, adds a trial by hand	Picks what to do	Reviews consequences and sends the request	Follows the status and gets the result
+Main barrier	An unknown merchant name looks like fraud	Long list with no priority; subscriptions mixed with bills and transfers	Bank name doesn't match the brand; next date is only a forecast	Too many alerts make people turn them off; trials have no first charge	"Cancel" mixes different outcomes; freezing the card doesn't stop charges	Legal wording; unclear what happens in the 3 business days	The merchant tries to charge again
+Design answer	Clear name and logo, the raw bank name, and why it was flagged ("repeated every 30 days")	One list with totals and the next 7/30 days; trial and price-increase badges	Detail with history and "It's a subscription / Not a subscription / I don't recognise this"	One reminder 3–7 days before; repeat only if the amount changes or nothing was done	Separate actions, each with its outcome: stop tracking, cancel with the merchant, stop charges at Plata, report a charge	Review screen, plain-language timing, request number and status timeline	Watch for new attempts; push "declined" or "charged"; quick dispute
+Metric	Share of detected series users confirm; false-positive rate	Share of users who open the section; view-to-detail rate	Time to recognise the merchant; correction rate	Reminder opt-in; reminder-to-action rate	Conversion per action; support contacts avoided	Request success rate; status questions per 1,000 requests	Repeat charges after a confirmed stop; CSAT
+07
+Solution
+
+One place where Plata finds recurring charges, shows what's coming and lets people act on a single merchant without touching their card.
+
+7.1
+Plata finds your subscriptions for you
+
+People notice a subscription only when it hits their balance, so Plata looks for charges that repeat or come from known subscription merchants and asks about them right away. A "Subscription found" pop-up opens over whatever screen you're on. You check the merchant, amount, frequency and card, set a reminder and tap Add. If it was a one-off, "Not a subscription" tells Plata to leave it alone.
+
+7.2
+Every recurring charge in one place
+
+The hub answers the first question people ask: how much is all this costing me? It shows the monthly and yearly totals, how many subscriptions are active and any payments waiting for review. Below, each subscription has its logo, plan and next charge date, so nothing hides among ordinary card payments.
+
+4+ subscriptions, search
+Under 3 subscriptions & payment found banner
+7.3
+No surprise charges, even yearly ones
+
+Yearly renewals and trials are the charges people forget most. The calendar lays out every upcoming charge by day, and a filter separates weekly, monthly and yearly plans. A reminder 3 days before each charge leaves time to decide.
+
+Calendar
+Subscription calendar
+7.4
+Stop one merchant, not the whole card
+
+People freeze or replace their card because they can't stop one merchant, and a new card may not stop the charge either. Banks can already block a recurring charge, but today, at Plata too, it takes a PDF form. Block turns that into one tap: Plata declines the next charge from that merchant, and the screen says plainly that the plan itself isn't cancelled. Cancel is the other path. It takes you to the merchant's own cancel page, because only the merchant can end the contract.
+
+Subscription page, block, cancel
+7.5
+Add anything Plata missed
+
+Detection won't catch everything, so people can add a subscription themselves. They pick a recurring payment from their transactions, check the details, and Plata tracks it with the same reminders and controls.
+
+Add a subscription, review, confirmation
+08
+Results
+Problem	Feature	Metric to track
+Subscriptions hide among ordinary charges	Auto-detection and the Subscriptions hub	Share of users who review detected payments
+Trials and yearly renewals surprise people	Calendar and reminders 3 days before	Reminder opt-in rate
+Stopping one merchant means blocking the card	Merchant block and the Cancel hand-off	Fewer card blocks and "lost card" reports tied to one merchant
+
+
+---
+
+## Hirely (portfolio link: #case-hirehi)
+
+Hirely:
+
+mobile application for job search and apply
+
+Users of different job search services often feel friction when applying through different forms and have to create and keep a CV.
+
+Role
+Product designer
+Year
+2026
+Scope
+Research, prototype, final UI
+Platform
+Mobile
+Type
+120+ screens
+01
+Overview
+About
+
+Hirely is a mobile application for job search and apply: vacancies, saved CVs, applications and employer chats in one app.
+
+Problem
+
+Users of different job search services often feel friction when applying through different forms and have to create and keep a CV.
+
+Process
+
+Research, audience segmentation, competitors analysis, user scenario elaboration, prototyping and final UI.
+
+02
+Initial hypotheses
+01
+
+Users abandon applications when they do not have a suitable resume ready.
+
+02
+
+Users want application status and employer communication in one place.
+
+03
+
+People maintain different resumes for different job categories.
+
+03
+Research
+Stage 1
+Target groups and interview insights
+
+During target audience segmentation, we identified three primary persona groups and used them to guide participant recruitment for in-depth interviews. Below are the personas and key interview insights.
+
+Group 1 · Junior specialists
+Anastasia, 22
+Recent graduate & junior specialist
+
+Uses LinkedIn to search for design-related roles and additional work. Wants to find a relevant entry-level position with acceptable salary and growth opportunities. Needs junior-friendly vacancies and transparent requirements. Gets frustrated by low-paid offers, irrelevant vacancies and limited options for candidates with little experience.
+
+Group 2 · Active job seeker
+Maxim, 23
+Middle+ specialist changing job
+
+Uses Work.ua and jobs.dou.ua when actively looking for work. Wants to find and apply for suitable positions with minimal repetitive work. Doesn't like switching between multiple platforms and re-entering CV information, and struggles with fragmented application results.
+
+Group 3 · Passive job seeker
+Liza, 34
+Passive job seeker
+
+Monitors the market occasionally while remaining employed. Wants a role with better salary, flexibility or career growth without active daily searching. Needs relevant recommendations, salary visibility, saved jobs and application status tracking. Passive candidates need low-effort discovery and clear signals that an opportunity is worth their attention.
+
+Stage 2
+Competitive analysis
+Group	Why we looked at them	Products
+01 Direct competitors	Established job-search platforms that cover the core journey: vacancy discovery, application, profile or CV management, and employer interaction. They were selected because they serve the same primary user need and compete directly for active job seekers.	
+
+02 Similar apps	Products that support job discovery or hiring but focus on a narrower audience, employment model, or part of the journey. They were selected to compare alternative approaches to search, company research, fast applications, and candidate–employer communication.	
+
+03 Indirect competitors	Tools that solve one specific task within the job-search process, such as CV creation or application preparation, without providing a full job marketplace. They were selected to identify specialised features users may rely on outside traditional job platforms.	
+
+Feature insights from competitor analysis. We identified relevant patterns across competitor products and combined them into one end-to-end job-search flow for Hirely.
+
+Early-career job discovery
+
+Prioritise junior roles, internships, and vacancies with realistic experience requirements.
+
+Reusable application data
+
+Allow users to reuse saved CVs and profile information across applications instead of entering the same data repeatedly.
+
+Application status tracking
+
+Keep submitted applications in one place and organise them by their current status.
+
+Direct employer communication
+
+Enable candidates to contact employers without moving to email or external messaging services.
+
+04
+Customer journey map
+Step	Registration	Career selection	Job list	Job details	Application	CV creation	Application tracking	Employer communication	Employer review
+User actions	View the welcome screens. Learn which features are available. Enter email, phone number and full name. Confirm personal data.	Select a profession or field. Add interest tags.	Browse jobs. Filter and sort results. Save jobs.	Read the description. Review conditions. Learn about the company.	Tap Apply. If no CV exists, start creating one. Add a cover letter. Tap Submit.	Add a photo. Fill in education and experience. Upload a PDF. Add portfolio links.	View all applications and their statuses.	Chat with the employer. Receive a call or interview invitation.	Rate the company. Write a review.
+Thoughts and questions	What can I do here? Why do I need onboarding? Can I skip it? Why is this data required? Is it stored securely?	Which profession should I choose? Can I change it later?	How can I filter jobs? Are remote jobs available?	How can I verify that the job is legitimate? Do I meet the requirements? Can I contact the employer?	What should I do if I do not have a CV? What is required to apply? Is a cover letter required? Can I edit it later?	What should I write in the experience section? Is a photo required? What if I have no experience?	How many applications have I submitted? How many were successful?	How can I contact the employer? Can I chat directly in the app?	Why should I leave a review? Will it be anonymous?
+Possible negative moments	Onboarding is too long. Boring screens. Too much text. Registration takes too long. Too many fields to complete.	The profession list is too broad or too limited.	Too few jobs. No useful filters or sorting. Too many irrelevant offers.	No contact details. Not enough company information. Unclear or incomplete conditions.	The user does not understand how to apply without a CV. Application is submitted without confirmation. The cover letter is not saved.	Takes too long to complete. Complex interface. Repeated data entry.	No transparency around applications. Difficult to assess job-search progress.	No reply from HR. Inconvenient communication. Conversation moves to external services.	The user does not want to spend time writing a review. Privacy concerns.
+Ideas and solutions	Use short animations or screen previews instead of long text. Add a Skip option. Minimise the number of fields. Add social sign-in.	Add profession search and suggestions. Allow several career interests. Add "Not sure yet".	Add tags for salary, remote work and internships. Create a "Recommended for you" feed. Show the number of matching jobs.	Add employer reviews. Allow candidates to ask the employer a question. Structure the job description.	Add a prompt: "No CV? Create one in a few steps." Offer file upload or a saved CV. Add cover-letter tips. Provide a preview. Offer editable templates.	Add autofill from the profile. Use a progress bar. Allow users to skip optional sections.	Add an application status tracker. Show estimated response time. Send status-change notifications.	Add an in-app chat. Show the job inside the conversation. Add interview reminders.	Add company ratings. Use a short review form. Request a review only after an eligible interaction.
+05
+Application architecture
+
+Five tabs carry the app: Home, Jobs, Applications, Messages and Profile, with sign-up, sign-in and password recovery before them.
+
+06
+Prototyping
+
+The clickable prototype links registration, job search, the main page, messages, applications and profile into one flow.
+
+07
+Main flows
+7.1
+Job search and filtration
+
+Open Jobs starts with Recommended, Latest and Following. Filters cover salary, region, format and type of work, results sort by relevance or salary, and an empty search suggests editing the query. Each job shows skills, company rating and an "Ask a question" sheet, and Apply offers a saved CV, a file upload or creating a CV.
+
+7.2
+CV creation
+
+A step-by-step CV builder: desired job, personal details, work experience, education and skills, with optional steps that can be skipped. The finished CV is saved to the profile and can be used for the application right away.
+
+7.3
+Messages
+
+All employer conversations live in one inbox with unread filters, search and support chat. Each chat shows the job and the submitted application, and chats can be archived, muted, reported or deleted.
+
+7.4
+Profile and settings
+
+The profile keeps personal info, saved CVs, skills, about and social links. Settings cover notifications, privacy, dark mode, language and help.
+
+08
+Design system
+
+Icons, placeholders, inputs, chips, job cards and colour variables with light and dark values keep 120+ screens consistent.
+
+09
+Results
+
+100+ screens. Over 100 UI screens were made during this project, with a dark theme in addition.

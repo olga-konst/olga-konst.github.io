@@ -1,0 +1,34 @@
+# Olga Ko — Product Designer & Design Engineer
+
+> Olga Konstantinova (Olga Ko) is a product designer and design engineer based in Tbilisi, Georgia. She designs mobile-first B2C and B2B products in fintech, AI and productivity, end to end: user research, UX flows, prototyping, UI, design systems in Figma, and front-end code. Open to full-time roles and selected freelance projects.
+
+## Contact
+- Email: olga.ko.design@gmail.com
+- X: https://x.com/0lgaKo
+- Dribbble: https://dribbble.com/Zarvarka
+- Pinterest: https://ru.pinterest.com/koteduc/
+- Location: Tbilisi, Georgia (GMT+4)
+- Status: available for work
+
+## Skills
+Product design, UX and UI design, mobile app design (iOS), web app and SaaS design, onboarding and conversion design, user research and interviews, competitor analysis, customer journey maps, prototyping, design systems, Figma, design engineering and front-end development (HTML, CSS, JavaScript). This portfolio site is designed and built by her.
+
+## Experience
+- Studiyo, product designer & design engineer, part-time, Jun 2026 – now: high-converting onboardings and app features for consumer apps such as Push Clock and Trip BFF.
+- Klyra, product designer, Sep 2025 – Jun 2026.
+- Respectoria, UI/UX designer, Aug 2023 – Apr 2025.
+
+## Case studies
+- [OrbIT](#case-orbit): AI project management for small teams (web app, 2026). Research with team leads, developers and freelancers; four-question onboarding that sets up a board from a recommended template, a template list or AI; Kanban, list, calendar and timeline views; task panel; team analytics. Role: product designer; research, prototype, UI.
+- [Banco Plata](#case-plata): subscription tracking inside a mobile bank (iOS feature, fintech, 2026). Detects recurring card charges, a Subscriptions hub, renewal calendar with reminders 3 days before, block one merchant without blocking the card, hand-off to the merchant's cancel page, add a missed subscription. Role: product designer; research, prototype.
+- [Hirely](#case-hirehi): mobile app for job search and apply (2026, 120+ screens with dark theme). Interviews and personas, competitor analysis, customer journey map, app architecture, prototyping, job search, step-by-step CV builder, applications, employer messages, profile, design system. Role: product designer; research, prototype, final UI.
+
+## Playground
+Concept apps and motion work: AI character swap video app, smart-glasses day summary, messenger gifts, karaoke, med kit tracker, object collection, file upload component, collectible pack opening, photo widget, driving HUD, paywall and onboarding animations, itinerary planner, fictional language app, caffeine tracker, focus apps, sign-up page, landing page hero animation.
+
+## CV
+- [Resume page](#resume)
+- [CV (PDF)](cv/Olga_Konstantinova_CV.pdf)
+
+## Optional
+- [Full case study text](llms-full.txt)
