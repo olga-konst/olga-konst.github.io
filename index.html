@@ -34,7 +34,7 @@
 :root{--sig:#7fd94a;--kb:#000;--bg:#f5f5f3;--card:#ffffff;--ink:#111113;--mute:#86868b;--line:#e1e1dd;--ph:#ececea;--dotc:#d6d6d2;--k1:#3d3d43;--k2:#1d1d21;--g1:#f5f5f3;--g2:#ffffff;--gb:#c8c8c3;--gh:#ffffff;--gr:rgba(0,0,0,.05);--gt:#2b2a2a;--lp:#d9d9d9;--psh:rgba(204,191,213,.3);--psh2:rgba(120,100,130,.35);color-scheme:light}
 @media(prefers-color-scheme:dark){:root:not([data-mode]){--bg:#09090a;--card:#111113;--ink:#f2f2f3;--mute:#86868d;--line:#232326;--ph:#18181b;--dotc:#232327;--k1:#4a4a51;--k2:#26262b;--g1:#2a2a2f;--g2:#1a1a1d;--gb:#000;--gh:rgba(255,255,255,.09);--gr:rgba(0,0,0,.6);--gt:#ececee;--lp:#2a2a2e;--psh:rgba(0,0,0,.45);--psh2:rgba(0,0,0,.7);color-scheme:dark}}
 html:root[data-mode=light]{--bg:#f5f5f3;--card:#ffffff;--ink:#111113;--mute:#86868b;--line:#e1e1dd;--ph:#ececea;--dotc:#d6d6d2;--k1:#3d3d43;--k2:#1d1d21;--g1:#f5f5f3;--g2:#ffffff;--gb:#c8c8c3;--gh:#ffffff;--gr:rgba(0,0,0,.05);--gt:#2b2a2a;--lp:#d9d9d9;--psh:rgba(204,191,213,.3);--psh2:rgba(120,100,130,.35);color-scheme:light}
-html:root[data-mode=dark]{--bg:#09090a;--card:#111113;--ink:#f2f2f3;--mute:#86868d;--line:#232326;--ph:#18181b;--dotc:#232327;--k1:#4a4a51;--k2:#26262b;--g1:#2a2a2f;--g2:#1a1a1d;--gb:#000;--gh:rgba(255,255,255,.09);--gr:rgba(0,0,0,.6);--gt:#ececee;--lp:#2a2a2e;--psh:rgba(0,0,0,.45);--psh2:rgba(0,0,0,.7);color-scheme:dark}
+html:root[data-mode=dark]{--bg:#09090a;--card:#1a1a1d;--ink:#f2f2f3;--mute:#9a9aa1;--line:#2e2e33;--ph:#26262a;--dotc:#26262b;--k1:#4a4a51;--k2:#26262b;--g1:#2a2a2f;--g2:#1a1a1d;--gb:#000;--gh:rgba(255,255,255,.09);--gr:rgba(0,0,0,.6);--gt:#ececee;--lp:#2a2a2e;--psh:rgba(0,0,0,.45);--psh2:rgba(0,0,0,.7);color-scheme:dark}
 *{box-sizing:border-box;min-width:0;border-radius:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;position:relative}
@@ -345,7 +345,7 @@ html[data-mode=dark] .btn:not(.g){color:#111113;text-shadow:0 1px 0 rgba(255,255
  box-shadow:0 0 0 1px rgba(0,0,0,.65),0 1px 0 rgba(255,255,255,.08),0 12px 24px -10px rgba(0,0,0,.7)}
 html[data-mode=dark] .btn.sm:not(.g){border-top-width:1px}
 html[data-mode=dark] .btn:not(.g):active{box-shadow:0 0 0 1px rgba(0,0,0,.65),inset 0 2px 5px rgba(0,0,0,.25)}
-html[data-mode=dark] .btn.g{--g1:#26262a;--g2:#1a1a1d;--gt:#d6d6da;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 0 0 1px rgba(255,255,255,.06),0 6px 14px -8px rgba(0,0,0,.6)}
+html[data-mode=dark] .btn.g{--g1:#313136;--g2:#232327;--gt:#d6d6da;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 0 0 1px rgba(255,255,255,.06),0 6px 14px -8px rgba(0,0,0,.6)}
 
 /* project cards: sticky stack + reveal */
 #cases{overflow:visible;border-radius:0}
@@ -512,7 +512,7 @@ html[data-mode=dark] .xcard{box-shadow:0 10px 28px -6px rgba(0,0,0,.75),0 2px 4p
 @media(max-width:900px){.ppers{grid-template-columns:minmax(0,1fr)}.pq4{grid-template-columns:minmax(0,1fr)}}
 /* playground: infinite canvas (Figma 189:6442) */
 .pgh{flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
-.pghint{margin:0;font:400 16px/1.3 "Inter Tight",sans-serif;color:var(--mute);max-width:none}
+.pghint{margin:0;white-space:nowrap;max-width:none!important;font:400 16px/1.3 "Inter Tight",sans-serif;color:var(--mute);max-width:none}
 .board.ifc{position:relative;margin:0 calc(-1 * var(--wp));height:700px;aspect-ratio:auto;border:0;border-radius:28px;overflow:hidden;background:var(--bg);
  cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:none;isolation:isolate}
 .board.ifc.pan{cursor:grabbing}
@@ -550,6 +550,18 @@ html[data-mode=dark] .xcard{box-shadow:0 10px 28px -6px rgba(0,0,0,.75),0 2px 4p
 .cvprev img{display:block;width:100%;height:auto;border-radius:20px}
 @media(max-width:600px){.cvprev{border-radius:20px;padding:6px}.cvprev img{border-radius:14px}}
 .btn.sm.sq.soc{width:38px;height:38px;padding:0!important;flex:none!important;justify-content:center}.btn.sm.sq.soc svg.i{width:19px;height:19px}
+/* whole case card is the link; desktop shows an "Open case" cursor bubble */
+.case-link{position:absolute;inset:0;z-index:3;border-radius:inherit}
+.case-link:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+.ccur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;display:flex;align-items:center;gap:6px;padding:10px 14px 10px 16px;border-radius:999px;
+ background:#111113;color:#fff;font:500 14px/1 "Inter Tight",sans-serif;white-space:nowrap;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);
+ opacity:0;scale:.6;transition:opacity .18s,scale .25s cubic-bezier(.2,.8,.2,1);will-change:transform}
+.ccur svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ccur.on{opacity:1;scale:1}
+html[data-mode=dark] .ccur{background:#fff;color:#111113}
+@media(hover:hover) and (pointer:fine){#cases .case,#cases .case-link{cursor:none}}
+@media(max-width:600px){.board.ifc{height:420px}}
+html[data-mode=dark] .tags span{background:#2a2a2f}
 /* free-font build: Fraunces (SOFT 100) for the serif, Redaction 35 for the pixel face */
 .psubt{letter-spacing:-.035em!important}.hero h1 .rl{letter-spacing:-.02em!important}
 </style>
@@ -585,39 +597,39 @@ html[data-mode=dark] .xcard{box-shadow:0 10px 28px -6px rgba(0,0,0,.75),0 2px 4p
     <h2 class="vh">Selected case studies</h2>
     <div class="seam" id="cases">
 <article class="case" id="orbit">
+ <a class="case-link" href="#case-orbit" aria-label="Open OrbIT case study"></a>
  <a class="gal" href="#case-orbit" aria-label="Open OrbIT case study"><img class="cov" src="img/cover-orbit.jpg" alt="OrbIT case study: easy task management for small teams" loading="lazy"><img class="lgo" src="img/logo-orbit.png" alt=""></a>
  <div class="cinfo">
   <small><span>AI project management</span><span>01</span></small>
   <div class="ttl"><h3>OrbIT</h3><p class="line">Easy task management for small teams</p></div>
   <p>New users stalled on an empty workspace. In three steps they now pick a goal and get a ready plan with tasks, owners and dates before they ever see a blank board.</p>
-  <div class="tags"><span>Web + Mobile</span><span>AI</span><span>Productivity</span></div>
-  <div class="btns"><a class="btn sm" href="#case-orbit">Read case study</a></div>
+  <div class="tags"><span>Web + Mobile</span><span>Productivity</span><span>AI</span></div>
  </div>
 </article>
 <article class="case" id="plata">
+ <a class="case-link" href="#case-plata" aria-label="Open Banco Plata case study"></a>
  <a class="gal" href="#case-plata" aria-label="Open Banco Plata case study"><img class="cov" src="img/cover-plata.jpg" alt="Banco Plata case study: subscription tracking in a mobile bank" loading="lazy"><img class="lgo" src="img/logo-plata.png" alt=""></a>
  <div class="cinfo">
-  <small><span>AI project management</span><span>02</span></small>
+  <small><span>Fintech · Mobile banking</span><span>02</span></small>
   <div class="ttl"><h3>Banco Plata</h3><p class="line">Subscription tracking: every recurring charge in one place.</p></div>
   <p>People lose track of what they pay for. The feature totals all subscriptions, flags renewals and price rises ahead of time, and makes cancelling one tap away.</p>
-  <div class="tags"><span>iOS</span><span>Feature</span></div>
-  <div class="btns"><a class="btn sm" href="#case-plata">Read case study</a></div>
+  <div class="tags"><span>iOS</span><span>Fintech</span><span class="cpt">Concept</span></div>
  </div>
 </article>
 <article class="case" id="hirehi">
+ <a class="case-link" href="#case-hirehi" aria-label="Open Hirely case study"></a>
  <a class="gal" href="#case-hirehi" aria-label="Open Hirely case study"><img class="cov" src="img/cover-hirehi.jpg" alt="Hirely case study: mobile app for job search and apply" loading="lazy"><img class="lgo" src="img/logo-hirehi.png" alt=""></a>
  <div class="cinfo">
   <small><span>Job search app</span><span>03</span></small>
   <div class="ttl"><h3>Hirely</h3><p class="line">Mobile application for job search and apply</p></div>
   <p>Applying through different job sites means filling in new forms and keeping several CVs. Hirely keeps jobs, saved CVs, applications and employer chats in one app.</p>
-  <div class="tags"><span>Mobile</span><span>120+ screens</span></div>
-  <div class="btns"><a class="btn sm" href="#case-hirehi">Read case study</a></div>
+  <div class="tags"><span>Mobile</span><span>Job search</span><span class="cpt">Concept</span></div>
  </div>
 </article></div>
   </section>
 
   <section id="playground">
-    <div class="sh sh-c pgh"><h2>Playground</h2><p class="pghint">Drag around to see more shots, click to open</p></div>
+    <div class="sh sh-c pgh"><h2>Playground</h2><p class="pghint">Drag to explore · pinch to zoom · click to open</p></div>
     <div class="board ifc" id="board" tabindex="0" aria-label="Playground canvas. Drag or use arrow keys to see more shots"><div class="ifw" id="ifw"></div></div>
   </section>
 
@@ -636,7 +648,7 @@ html[data-mode=dark] .xcard{box-shadow:0 10px 28px -6px rgba(0,0,0,.75),0 2px 4p
       <p>Open to full-time roles and selected freelance projects.</p></div>
       <div class="btns">
         <button class="btn sm" data-copy="olga.ko.design@gmail.com" data-done="Copied to clipboard"><span class="cl">olga.ko.design@gmail.com</span></button>
-                <a class="btn g sm" href="#" target="_blank" rel="noopener">Book a call</a>
+                <a class="btn g sm" href="https://cal.com/olga-ko" target="_blank" rel="noopener">Book a call</a>
         <a class="btn g sm sq soc" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="i" viewBox="0 0 24 24"><path d="M7 10V17"/><path d="M11 13V17M11 13C11 11.3431 12.3431 10 14 10C15.6569 10 17 11.3431 17 13V17M11 13V10"/><path d="M7.125 6.75H7M7.25 6.75C7.25 6.88807 7.13807 7 7 7C6.86193 7 6.75 6.88807 6.75 6.75C6.75 6.61193 6.86193 6.5 7 6.5C7.13807 6.5 7.25 6.61193 7.25 6.75Z"/><path d="M3 12C3 7.75736 3 5.63604 4.31802 4.31802C5.63604 3 7.75736 3 12 3C16.2426 3 18.364 3 19.682 4.31802C21 5.63604 21 7.75736 21 12C21 16.2426 21 18.364 19.682 19.682C18.364 21 16.2426 21 12 21C7.75736 21 5.63604 21 4.31802 19.682C3 18.364 3 16.2426 3 12Z"/></svg></a>
         <a class="btn g sm sq soc" href="https://x.com/0lgaKo" target="_blank" rel="noopener" aria-label="X" title="X"><svg class="i" viewBox="0 0 24 24"><path d="M3 21L10.5484 13.4516M21 3L13.4516 10.5484M13.4516 10.5484L8 3H3L10.5484 13.4516M13.4516 10.5484L21 21H16L10.5484 13.4516"/></svg></a>
         <a class="btn g sm sq soc" href="https://dribbble.com/Zarvarka" target="_blank" rel="noopener" aria-label="Dribbble" title="Dribbble"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M22 13.2644C21.0732 13.0906 20.12 13 19.1472 13C13.7948 13 9.03435 15.7425 6 20"/><path d="M19 5C15.8705 8.66742 11.1679 11 5.90962 11C4.56437 11 3.25548 10.8473 2 10.5587"/><path d="M14.6178 22C14.8684 20.786 15 19.5287 15 18.2407C15 11.9247 11.8343 6.34645 7 3"/></svg></a>
@@ -672,19 +684,19 @@ sync();
 
 const T=x=>`<span class="todo">${x}</span>`;
 const C=[
-{id:'orbit',name:'OrbIT',kind:'AI project management',line:'Easy task management for small teams',body:'New users stalled on an empty workspace. In three steps they now pick a goal and get a ready plan with tasks, owners and dates before they ever see a blank board.',tags:['Web + Mobile','AI','Productivity']},
-{id:'plata',name:'Banco Plata',kind:'AI project management',line:'Subscription tracking: every recurring charge in one place.',body:'People lose track of what they pay for. The feature totals all subscriptions, flags renewals and price rises ahead of time, and makes cancelling one tap away.',tags:['iOS','Feature']},
-{id:'hirehi',name:'Hirely',kind:'Job search app',line:'Mobile application for job search and apply',body:'Applying through different job sites means filling in new forms and keeping several CVs. Hirely keeps jobs, saved CVs, applications and employer chats in one app.',tags:['Mobile','120+ screens']}];
+{id:'orbit',name:'OrbIT',kind:'AI project management',line:'Easy task management for small teams',body:'New users stalled on an empty workspace. In three steps they now pick a goal and get a ready plan with tasks, owners and dates before they ever see a blank board.',tags:['Web + Mobile','Productivity','AI']},
+{id:'plata',name:'Banco Plata',kind:'Fintech · Mobile banking',line:'Subscription tracking: every recurring charge in one place.',body:'People lose track of what they pay for. The feature totals all subscriptions, flags renewals and price rises ahead of time, and makes cancelling one tap away.',tags:['iOS','Fintech','Concept']},
+{id:'hirehi',name:'Hirely',kind:'Job search app',line:'Mobile application for job search and apply',body:'Applying through different job sites means filling in new forms and keeping several CVs. Hirely keeps jobs, saved CVs, applications and employer chats in one app.',tags:['Mobile','Job search','Concept']}];
 const arrow=d=>`<svg class="i" viewBox="0 0 24 24"><path d="${d<0?'M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18':'M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18'}"/></svg>`;
 document.getElementById('cases').innerHTML=C.map((c,n)=>`
 <article class="case" id="${c.id}">
+ <a class="case-link" href="#case-${c.id}" aria-label="Open ${c.name} case study"></a>
  <a class="gal" href="#case-${c.id}" aria-label="Open ${c.name} case study"><img class="cov" src="img/cover-${c.id}.jpg" alt="${c.name} case study: ${c.line.replace(/\.$/,'')}" loading="lazy"><img class="lgo" src="img/logo-${c.id}.png" alt=""></a>
  <div class="cinfo">
   <small><span>${c.kind}</span><span>0${n+1}</span></small>
   <div class="ttl"><h3>${c.name}</h3><p class="line">${c.line}</p></div>
   <p>${c.body}</p>
-  <div class="tags">${c.tags.map(t=>`<span>${t}</span>`).join('')}</div>
-  <div class="btns"><a class="btn sm" href="#case-${c.id}">Read case study</a></div>
+  <div class="tags">${c.tags.map(t=>`<span${t==='Concept'?' class="cpt"':''}>${t}</span>`).join('')}</div>
  </div>
 </article>`).join('');
 
@@ -707,7 +719,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy
 /* playground: infinite canvas, drag to pan, click a shot to open the gallery */
 {
 const board=document.getElementById('board'),world=document.getElementById('ifw');
-if(matchMedia('(hover: none)').matches){const h=document.querySelector('.pghint');if(h)h.textContent='Drag to explore, tap a shot to open'}
+if(matchMedia('(hover: none)').matches){const h=document.querySelector('.pghint');if(h)h.textContent='Drag to explore · pinch to zoom · tap to open'}
 /* s: file in img/pg (or legacy img/shot-*), w: frame width in Figma at 275px image height */
 const S=[
  {id:'reels',t:'AI character swap',g:'Day 1',w:275,vid:'reels'},
@@ -733,13 +745,12 @@ const I=Object.fromEntries(S.map((d,i)=>[d.id,i]));
 const thumb=d=>d.old?'img/shot-'+d.id+'.jpg':'img/pg/'+(d.vid?(d.vid==='reels'?'reels-v':d.vid):d.id)+'.jpg',full=d=>d.old?'img/shot-'+d.id+'.jpg':'img/pg/'+d.id+'-full.jpg';
 const vid=(d,big)=>{const v=document.createElement('video');v.src='img/pg/'+d.vid+'.mp4';v.poster=thumb(d);v.muted=true;v.defaultMuted=true;v.loop=true;v.autoplay=true;v.playsInline=true;
  v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-label',d.t);v.disablePictureInPicture=true;v.preload=big?'auto':'metadata';v.play&&v.play().catch(()=>{});return v};
-/* rows repeat every 3; row 0 and 1 start as in Figma, every row loops sideways through all shots */
-const SEQ=[['reels','gift','glasses','instant','navi','sidequest','hero','foku','karaoke','itinerary','hud','xonia','medkit','decaff','lastrep','pomodormo','pony','boxes','upload'],
- ['medkit','boxes','upload','karaoke','decaff','reels','xonia','lastrep','navi','pony','pomodormo','hero','glasses','itinerary','hud','foku','sidequest','gift','instant'],
- ['foku','lastrep','hero','pony','itinerary','hud','instant','pomodormo','gift','upload','decaff','sidequest','xonia','glasses','navi','reels','boxes','karaoke','medkit']].map(r=>r.map(id=>I[id]));
-const OFF=[0,-8,-8],GX=12,GY=16,PAD=8,IH=275;
-let k=1,CH=0,rows=[];
-const layout=()=>{const W=board.clientWidth;k=W<700?.66:Math.min(1,Math.max(.8,W/1156));CH=(IH+PAD*2)*k;
+/* one order of shots; each row is that loop shifted by about a quarter (~1500px), so a shot is never near its own copy in the 3 rows around it. Row 0 and 1 start as in Figma */
+const ORD=['reels','gift','glasses','hud','pomodormo','medkit','boxes','upload','karaoke','decaff','xonia','lastrep','navi','pony','foku','sidequest','itinerary','hero','instant'];
+const SEQ=[ORD,ORD,ORD,ORD].map(r=>r.map(id=>I[id]));
+const OFF=[0,-1537,-3008,-4508],GX=12,GY=16,PAD=8,IH=275;
+let k=1,CH=0,rows=[],Z=1;const ZMIN=.75,ZMAX=2;
+const layout=()=>{const W=board.clientWidth;k=(W<700?.56:Math.min(1,Math.max(.8,W/1156)))*Z;CH=(IH+PAD*2)*k;
  rows=SEQ.map((q,ri)=>{let x=0;const xs=q.map(i=>{const cx=x;x+=(S[i].w+PAD*2)*k+GX*k;return cx});return{q,xs,P:x,o:OFF[ri]*k}})};
 let vx=0,vy=0,vxv=0,vyv=0;
 const pool=new Map();
@@ -748,7 +759,7 @@ const make=i=>{const d=S[i],f=document.createElement('figure');f.className='tcar
  const c=document.createElement('figcaption');c.textContent=d.t;const sp=document.createElement('span');sp.textContent=d.g;c.appendChild(sp);f.appendChild(c);return f};
 const render=()=>{const W=board.clientWidth,H=board.clientHeight,RH=CH+GY*k,seen=new Set();
  const r0=Math.floor(vy/RH)-1,r1=Math.ceil((vy+H)/RH);
- for(let r=r0;r<=r1;r++){const R=rows[((r%3)+3)%3],sh=R.o+Math.floor(r/3)*173*k,y=r*RH-vy;
+ for(let r=r0;r<=r1;r++){const R=rows[((r%4)+4)%4],sh=R.o,y=r*RH-vy;
   const n0=Math.floor((vx-sh)/R.P)-1,n1=Math.ceil((vx+W-sh)/R.P);
   for(let n=n0;n<=n1;n++)R.q.forEach((i,j)=>{const w=(S[i].w+PAD*2)*k,x=sh+n*R.P+R.xs[j]-vx;if(x+w<-20||x>W+20||y+CH<-20||y>H+20)return;
    const key=r+':'+n+':'+j;seen.add(key);let f=pool.get(key);
@@ -756,15 +767,24 @@ const render=()=>{const W=board.clientWidth,H=board.clientHeight,RH=CH+GY*k,seen
    f.style.width=w+'px';f.style.height=CH+'px';f.style.transform='translate3d('+x+'px,'+y+'px,0)'})}
  for(const [key,f] of pool)if(!seen.has(key)){if(f.contains(document.activeElement))continue;f.remove();pool.delete(key)}};
 const relayout=()=>{const ok=k;layout();vx*=k/ok;vy*=k/ok;for(const f of pool.values())f.style.setProperty('--k',k);board.style.setProperty('--k',k);render()};
+/* zoom around a point (board-relative px): trackpad pinch / ctrl+wheel, two-finger pinch on touch */
+const zoomAt=(nz,sx,sy)=>{nz=Math.min(ZMAX,Math.max(ZMIN,nz));if(Math.abs(nz-Z)<1e-4)return;const ok=k;Z=nz;layout();const r=k/ok;
+ vx=(vx+sx)*r-sx;vy=(vy+sy)*r-sy;for(const f of pool.values())f.style.setProperty('--k',k);board.style.setProperty('--k',k);render()};
 layout();board.style.setProperty('--k',k);render();
 new ResizeObserver(relayout).observe(board);
 /* pan with inertia */
 let p=null,raf=0;
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const glide=()=>{vxv*=.94;vyv*=.94;vx-=vxv;vy-=vyv;render();if(Math.abs(vxv)+Math.abs(vyv)>.15)raf=requestAnimationFrame(glide);else raf=0};
-board.addEventListener('pointerdown',ev=>{if(ev.button!==0)return;cancelAnimationFrame(raf);raf=0;
+const tp=new Map();let pin=null;
+const pinchInfo=()=>{const a=[...tp.values()],b=board.getBoundingClientRect();return{d:Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),mx:(a[0].x+a[1].x)/2-b.left,my:(a[0].y+a[1].y)/2-b.top}};
+board.addEventListener('pointerdown',ev=>{if(ev.pointerType==='touch'){tp.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});if(tp.size===2){p=null;board.classList.remove('pan');const i=pinchInfo();pin={d:i.d,z:Z,mx:i.mx,my:i.my};return}}},true);
+addEventListener('pointermove',ev=>{if(!tp.has(ev.pointerId))return;tp.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});if(pin&&tp.size===2){const i=pinchInfo();
+ vx-=i.mx-pin.mx;vy-=i.my-pin.my;pin.mx=i.mx;pin.my=i.my;zoomAt(pin.z*i.d/pin.d,i.mx,i.my);render()}},true);
+const tend=ev=>{tp.delete(ev.pointerId);if(tp.size<2)pin=null};addEventListener('pointerup',tend,true);addEventListener('pointercancel',tend,true);
+board.addEventListener('pointerdown',ev=>{if(ev.button!==0||pin)return;cancelAnimationFrame(raf);raf=0;
  p={id:ev.pointerId,x:ev.clientX,y:ev.clientY,lx:ev.clientX,ly:ev.clientY,t:performance.now(),on:false,card:ev.target.closest('.tcard')};vxv=vyv=0});
-addEventListener('pointermove',ev=>{if(!p||ev.pointerId!==p.id)return;
+addEventListener('pointermove',ev=>{if(pin||!p||ev.pointerId!==p.id)return;
  if(!p.on){if(Math.hypot(ev.clientX-p.x,ev.clientY-p.y)<5)return;p.on=true;board.classList.add('pan');try{board.setPointerCapture(p.id)}catch(e){}}
  const dx=ev.clientX-p.lx,dy=ev.clientY-p.ly,now=performance.now(),dt=Math.max(8,now-p.t);
  vx-=dx;vy-=dy;vxv=dx*16/dt;vyv=dy*16/dt;p.lx=ev.clientX;p.ly=ev.clientY;p.t=now;render()});
@@ -773,7 +793,7 @@ const up=ev=>{if(!p||ev.pointerId!==p.id)return;const q=p;p=null;board.classList
  if(performance.now()-q.t>80){vxv=vyv=0}if(!RM&&(Math.abs(vxv)+Math.abs(vyv)>.5))raf=requestAnimationFrame(glide)};
 addEventListener('pointerup',up);addEventListener('pointercancel',up);
 /* trackpad: sideways swipe pans; vertical wheel keeps scrolling the page */
-board.addEventListener('wheel',ev=>{if(Math.abs(ev.deltaX)>Math.abs(ev.deltaY)||ev.shiftKey){ev.preventDefault();cancelAnimationFrame(raf);raf=0;vx+=ev.shiftKey&&!ev.deltaX?ev.deltaY:ev.deltaX;render()}},{passive:false});
+board.addEventListener('wheel',ev=>{if(ev.ctrlKey){ev.preventDefault();const b=board.getBoundingClientRect();zoomAt(Z*Math.exp(-ev.deltaY*.01),ev.clientX-b.left,ev.clientY-b.top);return}if(Math.abs(ev.deltaX)>Math.abs(ev.deltaY)||ev.shiftKey){ev.preventDefault();cancelAnimationFrame(raf);raf=0;vx+=ev.shiftKey&&!ev.deltaX?ev.deltaY:ev.deltaX;render()}},{passive:false});
 board.addEventListener('keydown',ev=>{const c=ev.target.closest('.tcard');
  if(c&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();open(+c.dataset.i);return}
  const m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[ev.key];if(!m)return;ev.preventDefault();
@@ -987,7 +1007,7 @@ orbit:{name:'OrbIT',kind:'AI project management',year:'2026',line:'Onboarding th
  shots:['Welcome','Goal picker','Generating','First AI plan'],
  res:[['Time to first plan'],['Activation rate'],['Day-7 retention']],
  learn:['Asking for the goal first made every later step feel shorter.','The loading state mattered as much as the result: explaining the AI\'s work reduced drop-off during generation.','Next: let teams start from a shared template instead of a goal.']},
-plata:{name:'Banco Plata',kind:'Mobile banking',year:'2026',line:'Subscription tracking that puts every recurring charge in one place, with renewals and price rises flagged ahead of time.',
+plata:{name:'Banco Plata',kind:'Fintech · Mobile banking',year:'2026',line:'Subscription tracking that puts every recurring charge in one place, with renewals and price rises flagged ahead of time.',
  meta:[['Role','Product designer'],['Timeline',T('Add dates')],['Team',T('Add team')],['Platform','iOS'],['Tools','Figma']],
  tldr:['Recurring charges were buried in the transaction list, so customers were surprised by renewals and price rises.','A subscriptions hub with a monthly total, a renewal calendar, price-rise alerts and a direct path to cancel.',T('Add the headline result, e.g. weekly active users of the hub')],
  context:'Banco Plata\'s customers pay for more services every year: streaming, cloud storage, fitness, news. Each charge looks small on its own, and none of them were grouped anywhere in the app.',
@@ -1013,7 +1033,7 @@ hirehi:{name:'Hirely',kind:T('Add category'),year:'2026',line:'Connect vendors d
  learn:[T('Add learning 1'),T('Add learning 2'),T('Add next step')]}};
 const PLATA=`<div class="pcase"><div class="pcrumb"><a class="pback" href="#work"><svg class="i" viewBox="0 0 24 24"><path d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18"/></svg>All case studies</a></div>
 <header class="ph-head"><div><h1>Banco Plata:</h1><p class="psubt">subscriptions<i> you can see, plan and stop</i></p></div><p class="lede">Plata finds recurring charges on your card, warns you before they hit and lets you stop one merchant without blocking the whole card.</p></header>
-<div class="pmeta"><div><small>Role</small><b>Product designer</b></div><div><small>Year</small><b>2026</b></div><div><small>Scope</small><b>Research, prototype</b></div><div><small>Platform</small><b>iOS</b></div><div><small>Type</small><b>Feature</b></div></div>
+<div class="pmeta"><div><small>Role</small><b>Product designer</b></div><div><small>Year</small><b>2026</b></div><div><small>Scope</small><b>Research, prototype</b></div><div><small>Platform</small><b>iOS</b></div><div><small>Type</small><b>Concept feature</b></div></div>
 <video class="cover" src="img/plata/cover.mp4" poster="img/plata/cover.jpg" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback preload="auto" aria-label="Banco Plata subscriptions flow"></video>
 <div class="blk"><h2><span class="num">01</span>Overview</h2><div class="prose"><div class="pcards"><div class="pcard"><small>About</small><p>Plata is a mobile bank: a card, credit, cashback and interest-free installments in one app. I designed a feature that finds and tracks subscriptions and other recurring payments on the card.</p></div><div class="pcard"><small>Problem</small><p>Recurring charges were buried in the transaction list, so customers were surprised by renewals and price rises. And when people finally want to stop a charge, they can&#x27;t find the cancel button, so they block or report the whole card just to stop one merchant.</p></div><div class="pcard"><small>Challenge</small><p>Help people see every recurring charge on their card, know what&#x27;s coming before it&#x27;s charged, and stop the one they don&#x27;t need, without blocking the whole card.</p></div></div></div></div>
 <div class="blk"><h2><span class="num">02</span>Problem</h2><div class="prose"><p>Customers only notice a subscription when it hits their balance. Trials and yearly renewals arrive unannounced, and when people want to stop a charge, they can&#x27;t find how to cancel, so they block the whole card.</p><blockquote class="pq big"><p>&quot;Today he got an email saying he owed money… it turned out to be charges from Megacable and Netflix. If he cancels the card, I assume those charges will stop&quot;</p><span class="pv"><img src="img/plata/logo-reddit.png" alt="" loading="lazy">— r/MexicoFinanciero</span></blockquote></div></div>
@@ -1062,7 +1082,7 @@ const ORBIT=`<div class="pcase"><div class="pcrumb"><a class="pback" href="#work
 <div class="blk"><h2><span class="num">08</span>Results</h2><div class="prose"><div class="ptw"><table class="ptab pres"><thead><tr><th>Problem</th><th>Feature</th><th>Metric to track</th></tr></thead><tbody><tr><td>Setup comes before value</td><td>Recommended setup, templates and Create with AI</td><td>Share of new teams choosing a template or AI; share confirming the structure</td></tr><tr><td>AI output isn&#x27;t trusted</td><td>Editable board and task preview before creation</td><td>Share finishing setup after the preview</td></tr><tr><td>First task takes too long</td><td>Name + deadline only; tasks from a prompt</td><td>Time to first task; tasks created in week 1</td></tr><tr><td>Work and context are scattered</td><td>Task panel with files, subtasks and activity</td><td>Share of tasks with files or comments attached</td></tr><tr><td>Too many tasks, too little focus</td><td>My tasks by day; Analytics for leads</td><td>Overdue tasks per person; week-4 retention</td></tr></tbody></table></div></div></div></div>`;
 const HIRELY=`<div class="pcase"><div class="pcrumb"><a class="pback" href="#work"><svg class="i" viewBox="0 0 24 24"><path d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18"/></svg>All case studies</a></div>
 <header class="ph-head"><div><h1>Hirely:</h1><p class="psubt">mobile application<i> for job search and apply</i></p></div><p class="lede">Users of different job search services often feel friction when applying through different forms and have to create and keep a CV.</p></header>
-<div class="pmeta"><div><small>Role</small><b>Product designer</b></div><div><small>Year</small><b>2026</b></div><div><small>Scope</small><b>Research, prototype, final UI</b></div><div><small>Platform</small><b>Mobile</b></div><div><small>Type</small><b>120+ screens</b></div></div>
+<div class="pmeta"><div><small>Role</small><b>Product designer</b></div><div><small>Year</small><b>2026</b></div><div><small>Scope</small><b>Research, prototype, final UI</b></div><div><small>Platform</small><b>Mobile</b></div><div><small>Type</small><b>Concept app</b></div></div>
 <img class="cover" src="img/hirely/cover.jpg" alt="Hirely home screen on a phone">
 <div class="blk"><h2><span class="num">01</span>Overview</h2><div class="prose"><div class="pcards"><div class="pcard"><small>About</small><p>Hirely is a mobile application for job search and apply: vacancies, saved CVs, applications and employer chats in one app.</p></div><div class="pcard"><small>Problem</small><p>Users of different job search services often feel friction when applying through different forms and have to create and keep a CV.</p></div><div class="pcard"><small>Process</small><p>Research, audience segmentation, competitors analysis, user scenario elaboration, prototyping and final UI.</p></div></div></div></div>
 <div class="pgal"><figure style="flex:776 1 0;--w:776"><img src="img/hirely/icon.jpg" alt="Hirely app icon" loading="lazy"></figure><figure style="flex:1084 1 0;--w:1084"><img src="img/hirely/homescreen.jpg" alt="Hirely on the iPhone home screen" loading="lazy"></figure></div>
@@ -1167,6 +1187,22 @@ try{if(window.claude&&window.claude.use)window.claude.use('downloads').then(d=>{
 document.addEventListener('click',async e=>{const a=e.target.closest('a[download]');if(!a||!DL)return;e.preventDefault();
  try{const r=await fetch(a.getAttribute('href'));const b=await r.blob();await DL.save({filename:a.getAttribute('download')||'Olga_Konstantinova_CV.pdf',data:b})}
  catch(err){if(err&&err.code==='declined')return;if(err&&err.code)window.open(a.getAttribute('href'),'_blank','noopener')}});
+}
+
+/* case cards: a cursor bubble that says "Open case" on desktop */
+{
+if(matchMedia('(hover: hover) and (pointer: fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const b=document.createElement('div');b.className='ccur';b.setAttribute('aria-hidden','true');
+ b.innerHTML='Open case<svg viewBox="0 0 24 24"><path d="M9 6.65C9 6.65 15.94 6.11 16.92 7.08C17.89 8.06 17.35 15 17.35 15M16.5 7.5L6.5 17.5"/></svg>';
+ document.body.appendChild(b);
+ let tx=0,ty=0,x=0,y=0,run=false;
+ const tick=()=>{x+=(tx-x)*.22;y+=(ty-y)*.22;b.style.transform='translate3d('+(x+14)+'px,'+(y+14)+'px,0)';if(b.classList.contains('on')||Math.abs(tx-x)>.5)requestAnimationFrame(tick);else run=false};
+ document.addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;const on=!!(e.target.closest&&e.target.closest('#cases .case'))&&!document.getElementById('home').hidden;
+  if(on&&!b.classList.contains('on')){if(!run){x=tx;y=ty}b.classList.add('on')}else if(!on)b.classList.remove('on');
+  if(!run){run=true;requestAnimationFrame(tick)}},{passive:true});
+ document.addEventListener('pointerleave',()=>b.classList.remove('on'));
+ addEventListener('hashchange',()=>b.classList.remove('on'));
+}
 }
 /* headline: always two lines, scaled to fit */
 {
